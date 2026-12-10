@@ -1,0 +1,13 @@
+.git
+.venv
+venv
+__pycache__
+.pytest_cache
+.ruff_cache
+.mypy_cache
+.env
+*.db
+*.db-shm
+*.db-wal
+logs
+transcripts

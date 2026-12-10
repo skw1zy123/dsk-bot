@@ -1,0 +1,6 @@
+discord.py>=2.5,<3.0
+SQLAlchemy[asyncio]>=2.0.30,<3.0
+aiosqlite>=0.20,<1.0
+alembic>=1.13,<2.0
+pydantic-settings>=2.2,<3.0
+# Optional PostgreSQL driver: asyncpg>=0.29,<1.0

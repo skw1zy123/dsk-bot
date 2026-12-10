@@ -1,0 +1,16 @@
+services:
+  nexus:
+    build: .
+    container_name: nexus-discord-bot
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: sqlite+aiosqlite:////app/data/nexus.db
+      TRANSCRIPTS_DIRECTORY: /app/data/transcripts
+      LOG_FILE: /app/logs/nexus.log
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    restart: unless-stopped
+    init: true
+    stop_grace_period: 30s
